@@ -1,11 +1,11 @@
 // --- Testo introduttivo modificabile ---
-const introText = "Benvenutə nella nostra scatola dei ricordi 💫\nOgni immagine racconta un pezzetto di noi...";
+const introText = "Cia Viola, Tanti auguri di buon compleanno, questo è un piccolo pensiero per una persona speciale, uyn piccolo spazio dove poter ricordare le nostre avventure.";
 
 // --- Foto e didascalie modificabili ---
 const photos = [
-  { src: "img/1.jpg", caption: "La nostra prima avventura ❤️" },
-  { src: "img/2.jpg", caption: "Un momento indimenticabile ✨" },
-  { src: "img/3.jpg", caption: "Risate e calore, come caldarroste 🍂" }
+  { src: "img/1.jpg", caption: "Il nostro prima viaggio❤️" },
+  { src: "img/2.jpg", caption: "Con le nostre migliori amiche✨" },
+  { src: "img/3.jpg", caption: "🍂" }
 ];
 
 // --- Effetto macchina da scrivere ---
@@ -85,3 +85,4 @@ function spawnHearts() {
     setTimeout(() => heart.remove(), 3000);
   }
 }
+
